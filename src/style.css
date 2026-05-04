@@ -1,0 +1,30 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(251, 255, 0, 0.575);
+}
+
+.container {
+    background: white;
+    display: block;
+    padding: 40px;
+    text-align: center;
+}
+h2 {
+    margin-bottom: 30px
+}
+input {
+    width: 200px;
+    height: 30px;
+}
+input::placeholder {
+    text-align: center;
+    color: rgb(39, 39, 34);
+}
+button {
+    border-radius: 3px;
+    border: 1px solid black;
+    width: 100px;
+    height: 30px;
+}
